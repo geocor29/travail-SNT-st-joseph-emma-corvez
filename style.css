@@ -1,0 +1,21 @@
+h1
+{
+text-align: center;
+background-color: red;
+}
+p
+{
+font-family: Verdana, 
+font-style; italic;
+color: rgb(2, 0, 128);
+}
+#para_2
+{
+font-style: italic;
+color: plum;
+}
+#para_3
+{
+font-style: italic;
+color: orangered;
+}
